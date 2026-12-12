@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-11T08:40:47+00:00",
+ "updated": "2026-12-12T08:57:25+00:00",
  "prices": {
-  "FX:USDHKD": 7.8307,
+  "FX:USDHKD": 7.83,
   "LON:CRPU": 6.2246,
   "LON:EMCA": 6.668,
   "LON:IAUP": 37.15,
   "LON:IBTA": 6.012,
-  "LON:IDFF": 80.22,
+  "LON:IDFF": 78.455,
   "LON:ISEU": 42.865,
   "LON:LQDA": 6.199,
   "LON:NDIA": 9.523,
   "LON:SAJP": 9.031,
   "LON:SDIA": 6.409,
   "LON:SPYL": 17.346,
-  "LON:VDTY": 20.799,
+  "LON:VDTY": 20.8395,
   "LON:VJPA": 44.45,
   "LON:XMME": 78.67
  }
