@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-29T01:17:04+00:00",
+ "updated": "2026-12-29T22:52:12+00:00",
  "prices": {
-  "FX:USDHKD": 7.8382,
-  "LON:CRPU": 6.208,
-  "LON:EMCA": 6.6857,
-  "LON:IAUP": 36.33,
-  "LON:IBTA": 6.0094,
-  "LON:IDFF": 77.2551,
-  "LON:ISEU": 43.905,
-  "LON:LQDA": 6.1571,
-  "LON:NDIA": 9.247,
-  "LON:SAJP": 9.379,
-  "LON:SDIA": 6.4168,
-  "LON:SPYL": 18.372,
-  "LON:VDTY": 20.6995,
-  "LON:VJPA": 46.29,
-  "LON:XMME": 80.64
+  "FX:USDHKD": 7.8381,
+  "LON:CRPU": 6.198,
+  "LON:EMCA": 6.691,
+  "LON:IAUP": 35.97,
+  "LON:IBTA": 6.012,
+  "LON:IDFF": 78.295,
+  "LON:ISEU": 43.83,
+  "LON:LQDA": 6.142,
+  "LON:NDIA": 9.205,
+  "LON:SAJP": 9.4,
+  "LON:SDIA": 6.417,
+  "LON:SPYL": 18.362,
+  "LON:VDTY": 20.683,
+  "LON:VJPA": 46.47,
+  "LON:XMME": 80.38
  }
 }
